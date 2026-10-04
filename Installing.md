@@ -3,7 +3,7 @@
 **Requires:** Foundry VTT v13.
 
 **Works well with:**
-- **KG Transit**, for each city's rail network, its airports and flights between cities. See [[KG Transit]].
+- **[KG Transit](https://github.com/KonteiKeisei/kg-transit)**, for each city's rail network, its airports and flights between cities. See [[KG Transit]].
 - **[Calendaria](https://github.com/Sayshal/calendaria)**, so the map follows the world's time of day (day and night looks).
 
 ## From Foundry

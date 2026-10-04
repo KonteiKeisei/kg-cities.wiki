@@ -23,7 +23,7 @@ See [[Roadmap]].
 4. [[Editing Points of Interest]]
 5. [[The 1980s]]
 6. [[Settings]]
-7. [[KG Transit]]: rail networks, airports and flights, set up for you on city scenes
+7. [[KG Transit]]: rail networks, airports and flights, set up for you on city scenes ([on GitHub](https://github.com/KonteiKeisei/kg-transit))
 8. [[For Module Developers]]
 9. [[Roadmap]]
 10. [[Licenses and Credits]]

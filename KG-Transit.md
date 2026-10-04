@@ -1,6 +1,12 @@
 # KG Transit
 
-**KG Transit** is a separate module and a good one on its own: build a rail network on any scene, with stations, lines, themes, ride interiors and fares, and let your party ride it.
+**[KG Transit](https://github.com/KonteiKeisei/kg-transit)** is a separate module and a good one on its own: build a rail network on any scene, with stations, lines, themes, ride interiors and fares, and let your party ride it.
+
+**Get it:** [github.com/KonteiKeisei/kg-transit](https://github.com/KonteiKeisei/kg-transit). In Foundry's **Install Module**, paste its manifest URL:
+
+```
+https://github.com/KonteiKeisei/kg-transit/releases/latest/download/module.json
+```
 
 It is also made to work directly with KG Cities. On a city scene, it does the setup for you.
 
